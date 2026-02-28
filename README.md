@@ -1,4 +1,15 @@
-## Hi there 👋
+# Hi 👋 I'm Ayush
+
+🚀 Frontend Developer  
+💻 Building Modern Glow UIs  
+🎮 Roblox Game Developer  
+
+## Projects
+- Neon AI Chat UI
+- Modern Glow Calculator
+- Roblox Horror Map (WIP)
+
+📩 Open for freelance work## Hi there 👋
 
 <!--
 **Ayush-skill/Ayush-skill** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
